@@ -1,26 +1,40 @@
-### Hi there 👋
+# Hi, I'm Brandon 👋
 
-<!--
-**ucrengineer/ucrengineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Engineer | Azure Solutions Architect | AI Engineer**
 
+I'm a software and mechanical engineer specializing in enterprise software development, cloud architecture, artificial intelligence, and business process automation.
 
-Here are some ideas to get you started:
--->
+I'm passionate about solving complex problems, building scalable systems, and leveraging AI to drive business transformation.
 
-- 🔭 I'm interested in software development and financial markets
-<!--
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Microsoft Certifications
 
+[![Microsoft Certifications](assets/Microsoft_Certification_Badges.png)](https://learn.microsoft.com/en-us/users/ucrengineer/credentials)
 
-<!-- ![microsoft-certified-azure-developer-associate 1 (2)](https://github.com/ucrengineer/ucrengineer/assets/52877259/e9bd60ca-1e27-4e29-9245-729b201b49d5)-->
+- **AZ-305** — Azure Solutions Architect Expert
+- **AI-103** — Azure AI Apps and Agents Developer Associate
+- **AZ-204** — Azure Developer Associate
+- **AZ-104** — Azure Administrator Associate
 
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=ucrengineer&show_icons=true&theme=tokyonight)
+[Verify Microsoft Certifications](https://learn.microsoft.com/en-us/users/ucrengineer/credentials)
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ucrengineer&show_icons=true&theme=tokyonight)
+## Technical Expertise
+
+- **Development:** C#, .NET, ASP.NET Core, Blazor, JavaScript
+- **Cloud:** Microsoft Azure, Container Apps, App Service
+- **AI:** Microsoft Foundry, AI Agents, Generative AI, MCP
+- **Data:** SQL Server, Azure SQL, Redis
+- **Architecture:** Distributed Systems, Microservices, Event-Driven Architecture
+- **DevOps:** GitHub Actions, Azure DevOps, Docker
+
+## Interests
+
+- Enterprise AI & Business Transformation
+- Cloud Architecture & Software Engineering
+- Financial Markets & Quantitative Analysis
+- Engineering & Problem Solving
+
+## GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ucrengineer&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ucrengineer&show_icons=true&theme=tokyonight)
