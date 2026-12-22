@@ -8,7 +8,7 @@ I'm passionate about solving complex problems, building scalable systems, and le
 
 ## Microsoft Certifications
 
-[![Microsoft Certifications](assets/Microsoft_Certification_Badges.png)](https://learn.microsoft.com/en-us/users/ucrengineer/credentials)
+[![Microsoft Certifications](assets/Microsoft_Certifications.png)](https://learn.microsoft.com/en-us/users/ucrengineer/credentials)
 
 - **AZ-305** — Azure Solutions Architect Expert
 - **AI-103** — Azure AI Apps and Agents Developer Associate
